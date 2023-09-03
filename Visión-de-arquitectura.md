@@ -40,4 +40,123 @@ Teniendo en cuenta que la única restricción tecnológica indicada corresponde 
 |Repositorio  | Github |
 |Proveedor Nube | AWS |
 
+### 6. Esfuerzo estimado 
+
+La disponibilidad de los integrantes del equipo corresponde 12 horas por cada recurso, por lo que a la semana se cuenta con un total de 48 horas de esfuerzo/hombre. Tiempo de trabajo 14 semanas. 
+
+Por lo anterior se tiene un total de 672 h, para las actividades de diseño, arquitectura, experimentación y construcción del producto final, además de las tareas de gestión de proyecto. 
+
+### 7. Modelo de contexto 
+![image](https://github.com/aforero31/G18_ProyectoFinal/assets/98658496/773a37e4-5f3d-4bab-945a-04ab71349c60)
+
+### 8. Modelo de dominio 
+![image](https://github.com/aforero31/G18_ProyectoFinal/assets/98658496/a6129750-4706-4b61-9e0a-36f2a3050645)
+
+### 9. Modelo de componentes 
+![image](https://github.com/aforero31/G18_ProyectoFinal/assets/98658496/29f9ee6f-358a-45b6-bbff-09bb75c3f1da)
+
+### 10. Modelo de despliegue 
+![image](https://github.com/aforero31/G18_ProyectoFinal/assets/98658496/ba7632ad-d945-49fc-874c-1f00e19b2c4f)
+
+### 11. Definición de frameworks y ambientes 
+
+|Framework / Ambiente | Decisión |
+|---------------------|----------|
+|Framework pruebas    |Unittest, Cypress, Jest |
+|Framework componente web | React |
+|Framework componente móvil | React (PWA) |
+|Framework componente backend | Flask |
+|Ambiente cloud backend |Production & Development |
+
+ 
+
+ 
+
+ 
+
+ 
+
+Facilidad de modificación al agregar o modificar sets de pruebas 
+
+ 
+
+Como administrador de ABC Jobs cuando ingreso al módulo de configuración de pruebas, dado que el sistema se encuentra en operación normal, quiero agregar o modificar un set de pruebas para actualizar su contenido. Esto debe suceder, en menos de 1 hora 
+
+ 
+
+estilo		3-niveles, microservicios, orientado a eventos 
+
+táctica		Mantener una alta cohesión 
+
+táctica		Mantener un bajo acoplamiento 
+
+táctica		Mantener componentes de bajo tamaño 
+
+patrón		única responsabilidad, alta cohesión y bajo acoplamiento, facade, mediador 
+
+ 
+
+ 
+
+ 
+
+Escalabilidad al atender candidatos presentando pruebas 
+
+ 
+
+Como administrador de ABC Jobs cuando ingreso al sistema de pruebas, dado que el sistema se encuentra en operación normal, quiero poder ejecutar pruebas con concurrencia de 30 hasta 100 usuarios a la vez para continuar con los procesos de selección. Esto debe suceder, el 100% de las veces 
+
+  
+
+estilo		3-niveles 
+
+táctica		manejo de recursos compartidos - múltiples copias de computación 
+
+táctica		manejo de recursos compartidos - múltiples copias de datos 
+
+patrón		única responsabilidad, alta cohesión y bajo acoplamiento 
+
+ 
+
+ 
+
+ 
+
+Latencia en la evaluación de la respuesta 
+
+Como administrador de ABC Jobs cuando un candidato se encuentra resolviendo una prueba, dado que el sistema se encuentra en operación normal, quiero que evalúe su respuesta para asignar el puntaje a esa pregunta. Esto debe suceder, en menos 0.3 seg 
+
+ 
+
+estilo		3-niveles 
+
+táctica		acceso a los recursos - dar prioridad a los eventos 
+
+táctica		manejo de recursos compartidos - múltiples copias de computación 
+
+táctica		manejo de recursos compartidos - múltiples copias de datos 
+
+patrón		… 
+
+ 
+
+ 
+
+Disponibilidad de presentación pruebas de selección 
+
+Como candidato de ABC Jobs cuando ingreso al sistema de pruebas, dado que el sistema se encuentra en operación normal, quiero poder presentar las pruebas asignadas para continuar el proceso de selección. Esto debe suceder los 7 días de la semana, las 24 horas del día, los 365 días del año 
+
+ 
+
+estilo		Microservicios 
+
+táctica		Detectar fallas – healthcheck 
+
+táctica		Enmascarar fallas - identificar y retirar componente defectuoso 
+
+táctica		Recuperación de fallos – reinicio de componente 
+
+patrón		Retries, Timeout, Circuit Breaker 
+
+
  
