@@ -1,19 +1,20 @@
-#### [Home](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki)
+#### [Home](https://github.com/aforero31/G18_ProyectoFinal/wiki) 
 ---------
-#### Visión del proyecto
-* [User Story Map](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Visual-Story-Map)
-* [Product Backlog](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Product-Backlog)
+#### Gerencia del proyecto
+* [Acta de constitución](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Visual-Story-Map)
+* [EDT](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Product-Backlog)
 * [Matriz Riesgos](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Matriz-de-Riesgo)
 ---------
 #### Requerimientos
+* [Story Map](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Historias-de-Usuario)
 * [Historias de usuario](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Historias-de-Usuario)
-* [Historias de usuario Sprint-1](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Historias-de-Usuario-Sprint-1)
+* [Backlog](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Historias-de-Usuario-Sprint-1)
 ---------
 #### Arquitectura
-* [Estrategia de Arquitectura - General](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Estrategia-de-Arquitectura)
-  * [Arquitectura - Inicial](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura---Inicial)
-  * [Arquitectura - Sprint 1](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura---Sprint-1)
-  * [Arquitectura - Sprint 2](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura-Sprint-2)
+* [Visión de arquitectura](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Estrategia-de-Arquitectura)
+* [Arquitectura propuesta](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura---Inicial)
+* [Experimento](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura---Sprint-1)
+* [Resultados experimento](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura-Sprint-2)
 ---------
 #### Documentación usuario
 
