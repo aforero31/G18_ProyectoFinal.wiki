@@ -5,9 +5,7 @@ ABC se dedica a la intermediación entre empresas que necesitan talento en tecno
 ### 2. Objetivos del stakeholder 
 
 * Aumentar su presencia en más países para convertirse en uno de los 5 proveedores de recursos más importantes en Latino América en los próximos 5 años. 
-
 * Tener más de 30.000 recursos técnicos en su base de datos, así como 500 empresas a nivel mundial durante los próximos 2 años. 
-
 * Garantizar la seguridad en la aplicación a diferentes niveles, tales como que la información de los recursos de un proyecto solo sea gestionada por el cliente, los datos de las pruebas técnicas y psicológicas solo tengan acceso personal restringido de ABC y que se cuente con mecanismos de constante evaluación para evitar la suplantación y engaño en la presentación de pruebas de selección. 
 
 ### 3. Riesgos identificados 
@@ -24,11 +22,11 @@ ABC se dedica a la intermediación entre empresas que necesitan talento en tecno
 
 4. Restricciones de negocio: 
 
-Tamaño del equipo: 4 integrantes 
-
-Diseño y arquitectura: 4 semanas 
-
-Tiempo de desarrollo: 7 semanas 
+|Tamaño del equipo      | 4 integrantes             |
+|-----------------------|---------------------------|
+|Diseño y arquitectura  | 4 semanas                 |
+|-----------------------|---------------------------|
+|Tiempo de desarrollo   | 7 semanas                 |
 
  
 
