@@ -20,7 +20,7 @@ ABC se dedica a la intermediación entre empresas que necesitan talento en tecno
 * Retiro de integrante(s) del equipo del proyecto. 
 * Sobredimensionamiento en los compromisos que lleven a no entregar de manera completa. 
 
-4. Restricciones de negocio: 
+### 4. Restricciones de negocio: 
 
 |Tamaño del equipo      | 4 integrantes             |
 |-----------------------|---------------------------|
@@ -28,34 +28,15 @@ ABC se dedica a la intermediación entre empresas que necesitan talento en tecno
 |-----------------------|---------------------------|
 |Tiempo de desarrollo   | 7 semanas                 |
 
- 
-
-5. Restricciones de tecnología: 
+### 5. Restricciones de tecnología: 
 
 Teniendo en cuenta que la única restricción tecnológica indicada corresponde a que el producto final debe estar compuesto por una aplicación web y aplicación móvil bajo infraestructura en la nube, se decide trabajar con el siguiente stack tecnológico:  
 
-Backend 
-
-Python 
-
-Frontend (web, móvil) 
-
-React 
-
-BD 
-
-Postgres 
-
-IDE 
-
-Visual Code 
-
-Repositorio  
-
-Github 
-
-Proveedor Nube 
-
-AWS 
+|Backend |Python |
+|Frontend (web, móvil) |React |
+|BD |Postgres |
+|IDE | Visual Code |
+|Repositorio  | Github |
+|Proveedor Nube | AWS |
 
  
