@@ -16,6 +16,9 @@
 * [Experimento](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura---Sprint-1)
 * [Resultados experimento](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Arquitectura-Sprint-2)
 ---------
+#### Pruebas
+* [Estrategia de pruebas](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo33/wiki/Presentaci%C3%B3n-Bad-Smells)
+---------
 #### Documentación usuario
 
 ---------
